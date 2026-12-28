@@ -1,27 +1,36 @@
 # proFuzeSlice
 
-Split any song into vocals, drums, bass and melody, right on your Android phone or tablet. It works offline.
+**Split the track. Play the parts.**
+
+Split any song into vocals, drums, bass and melody, right on your Android phone or tablet.
+
+## What you can do
+
+- Play only the vocals, only the beat, or any mix of the four parts
+- Turn each part up or down with its own fader
+- Karaoke, Acapella and Beats & Bass with one tap
+- See the BPM and the key of your song
+- Open your slices in proFuzeCORE and mix them live
+- Play offline: your songs stay on your device
 
 ## Download
 
-The newest version is under **Releases**, on this page.
-
-1. Open **Releases** and take the newest `proFuzeSlice-<version>.apk`.
-2. Open the file on your device. Android asks once whether your browser may install apps.
+1. Open **Releases** on this page and tap the newest app file. Its name ends with `.apk`.
+2. Open the file on your phone or tablet. If Android asks, allow your browser to install apps.
 3. Start SLICE and press **ACTIVATE**.
 
-Needs Android 10 or newer and a 64-bit device.
+For Android 10 or newer. Some older devices cannot run it.
 
-## Free license
+## Price
 
-SLICE is free. It goes online once, when you press ACTIVATE, to get its free license. No payment, no account, no code. After that it works without internet, and your songs never leave your device.
+SLICE is free. No payment and no account. It goes online once to get its free license, and works without internet after that.
 
-## Is my file the right one?
+## New versions
 
-Every release shows the SHA-256 number of its file. Only files from this page are ours.
+New versions come out on this page. Follow us on [Facebook](https://www.facebook.com/profuze.scratch/) to hear about them. Install the new version over the old one: your songs and settings stay.
 
 ## Help
 
-Write to our Facebook page.
+Write to us on [Facebook](https://www.facebook.com/profuze.scratch/). More about our apps and gear: [profuzekut.com](https://profuzekut.com)
 
-© 2026 proFuze Solutions. All rights reserved. This page has the finished app only. SLICE contains the work of others: their licenses are in its menu, under OPEN-SOURCE LICENSES.
+© 2026 proFuze Solutions. All rights reserved. Get our apps only from here or from profuzekut.com. Open-source licenses: in the menu of the app.
